@@ -1,0 +1,12 @@
+// This is a smple program to test my scanner
+namba main(){
+  namba count = 0;
+  desimali rate = 3.14e-2;
+  herufi c = '\n';
+
+  wakati(count <= 10 && c!='x'){
+    count += 1;
+    count++;
+  }
+  rudisha count;
+}
